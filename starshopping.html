@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Star Shopping</title>
+
+<script>
+function loginUser() {
+
+var username = document.getElementById("username").value;
+var password = document.getElementById("password").value;
+
+if(username !== "" && password !== ""){
+
+document.getElementById("loginPage").style.display="none";
+document.getElementById("shopPage").style.display="block";
+
+}
+
+else{
+alert("Please enter username and password");
+}
+
+}
+</script>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+/* Login Box */
+
+.login-box{
+background:white;
+width:300px;
+margin:auto;
+margin-top:120px;
+padding:20px;
+border-radius:8px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+padding:8px;
+margin:5px;
+width:90%;
+}
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+button:hover{
+background:#218838;
+}
+
+/* Shop Page */
+
+.products{
+margin-top:30px;
+}
+
+.product{
+background:white;
+display:inline-block;
+width:200px;
+margin:10px;
+padding:15px;
+border-radius:5px;
+box-shadow:0 0 5px gray;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage" class="login-box">
+
+<h2>Login</h2>
+
+<form onsubmit="loginUser(); return false;">
+
+<input type="text" id="username" placeholder="Username"><br><br>
+
+<input type="password" id="password" placeholder="Password"><br><br>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+<!-- STAR SHOPPING PAGE -->
+
+<div id="shopPage" style="display:none;">
+
+<h1>Welcome to Star Shopping</h1>
+<p>Your Online Shopping Website</p>
+
+<div class="products">
+
+<div class="product">
+<h3>Smart Watch</h3>
+<p>₹1999</p>
+</div>
+
+<div class="product">
+<h3>Headphones</h3>
+<p>₹899</p>
+</div>
+
+<div class="product">
+<h3>Shoes</h3>
+<p>₹2499</p>
+</div>
+
+<div class="product">
+<h3>Backpack</h3>
+<p>₹999</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
